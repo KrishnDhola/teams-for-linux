@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.38.0](https://github.com/IsmaelMartinez/teams-for-linux/compare/v2.37.0...v2.38.0) (2026-12-25)
+
+
+### Features
+
+* **meetings:** open shared content in a window of its own ([#3415](https://github.com/IsmaelMartinez/teams-for-linux/issues/3415)) ([b2e8329](https://github.com/IsmaelMartinez/teams-for-linux/commit/b2e83291fab51597a65afd7d8a81520df834f6c5))
+* **multi-account:** cycle profiles from the keyboard and open one with --profile-id ([#3419](https://github.com/IsmaelMartinez/teams-for-linux/issues/3419)) ([5838690](https://github.com/IsmaelMartinez/teams-for-linux/commit/5838690bf313781f50b2b34a0aace14f4a738b01))
+* **secondaryWindow:** opt-in second Teams window for calls ([#3401](https://github.com/IsmaelMartinez/teams-for-linux/issues/3401)) ([b772ffc](https://github.com/IsmaelMartinez/teams-for-linux/commit/b772ffc99fe64d32da83d5b7420d31b0a1ff32d9))
+* **webauthn:** find Chrome and Edge beta for the browser backend ([#3421](https://github.com/IsmaelMartinez/teams-for-linux/issues/3421)) ([76febed](https://github.com/IsmaelMartinez/teams-for-linux/commit/76febed75708c992697951c4f0b0147c74581ea8))
+
 ## [2.37.0](https://github.com/IsmaelMartinez/teams-for-linux/compare/v2.36.0...v2.37.0) (2026-12-23)
 
 

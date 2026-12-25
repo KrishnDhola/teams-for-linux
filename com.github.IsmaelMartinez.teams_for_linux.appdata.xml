@@ -14,6 +14,16 @@
   <url type="bugtracker">https://github.com/IsmaelMartinez/teams-for-linux/issues</url>
   <launchable type="desktop-id">com.github.IsmaelMartinez.teams_for_linux.desktop</launchable>
   <releases>
+    <release version="2.38.0" date="2026-12-25">
+      <description>
+        <ul>
+          <li>meetings: open shared content in a window of its own (#3415)</li>
+          <li>multi-account: cycle profiles from the keyboard and open one with --profile-id (#3419)</li>
+          <li>secondaryWindow: opt-in second Teams window for calls (#3401)</li>
+          <li>webauthn: find Chrome and Edge beta for the browser backend (#3421)</li>
+        </ul>
+      </description>
+    </release>
     <release version="2.37.0" date="2026-12-23">
       <description>
         <ul>

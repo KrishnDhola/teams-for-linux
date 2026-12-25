@@ -10,6 +10,10 @@
 * **secondaryWindow:** opt-in second Teams window for calls ([#3401](https://github.com/IsmaelMartinez/teams-for-linux/issues/3401)) ([b772ffc](https://github.com/IsmaelMartinez/teams-for-linux/commit/b772ffc99fe64d32da83d5b7420d31b0a1ff32d9))
 * **webauthn:** find Chrome and Edge beta for the browser backend ([#3421](https://github.com/IsmaelMartinez/teams-for-linux/issues/3421)) ([76febed](https://github.com/IsmaelMartinez/teams-for-linux/commit/76febed75708c992697951c4f0b0147c74581ea8))
 
+### Thanks
+
+Big thanks to @AdolfoCarneiro, @joakim-tjernlund, @jpenberthy, @schummar for contributing to this release.
+
 ## [2.37.0](https://github.com/IsmaelMartinez/teams-for-linux/compare/v2.36.0...v2.37.0) (2026-12-23)
 
 
